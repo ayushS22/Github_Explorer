@@ -43,7 +43,7 @@ styles.css contains styling
 Installation and Setup
 
 Clone the repository
-git clone https://github.com/your-username/github-explorer.git
+git clone https://github.com/ayushS22/Github_Explorer.git
 
 Go to project folder
 cd github-explorer
