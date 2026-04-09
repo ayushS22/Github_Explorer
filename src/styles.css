@@ -1,0 +1,52 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+input {
+  padding: 10px;
+  width: 60%;
+  margin-bottom: 20px;
+}
+
+.users {
+display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;  /*  more space */
+}
+
+.user-card {
+ border: 1px solid #ccc;
+  padding: 10px;
+  cursor: pointer;
+  position: relative;   /*  important */
+  z-index: 2;
+}
+
+.user-card img {
+   border: 1px solid #ccc;
+  padding: 10px;
+  cursor: pointer;
+  width: 120px;          /*  fixed size */
+  text-align: center;
+}
+
+.repo-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px;
+}
+.repos {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px solid #ccc;
+  position: relative;
+  z-index: 1;
+}
