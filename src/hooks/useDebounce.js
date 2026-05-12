@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-// Import React hooks to manage state and side effects
+// Import React hooks to manage state and side effects firstly
 
 const useDebounce = (value, delay) => {
   // Custom hook that takes:
